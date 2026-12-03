@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 2,
-	"VersionName": "0.2.0",
+	"Version": 3,
+	"VersionName": "0.2.1",
 	"FriendlyName": "Gaia",
 	"Description": "Watches AI agents, flags behaviour that looks broken, and records what they did. Development builds only.",
 	"Category": "AI",

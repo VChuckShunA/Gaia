@@ -2,6 +2,12 @@
 
 The plugin version is `VersionName` in `Gaia.uplugin`; the log's own version is `schema` in each session's first line. See "Versions" in the [README](README.md).
 
+## 0.2.1
+
+Log schema 3, unchanged.
+
+- **Fixed:** the plugin built inside a project but failed on its own (`BuildPlugin`) for the game target: two includes were missing.
+
 ## 0.2.0
 
 Log schema 3 (a new field only).

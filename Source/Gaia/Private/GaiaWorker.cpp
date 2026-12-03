@@ -12,6 +12,7 @@
 #include "Misc/DateTime.h"
 #include "Misc/EngineVersion.h"
 #include "Misc/Paths.h"
+#include "Templates/Greater.h"
 
 namespace Gaia
 {

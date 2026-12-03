@@ -3,6 +3,7 @@
 #include "GaiaLibrary.h"
 
 #include "GaiaSubsystem.h"
+#include "GameFramework/Actor.h"
 
 void UGaiaLibrary::SetSessionLabel(const FString& Label)
 {
